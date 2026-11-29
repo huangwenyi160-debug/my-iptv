@@ -1983,6 +1983,7 @@ https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-43
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="ZooMoo.sg@SD",ZooMoo (1080p)
 http://168.196.127.137:6001/play/a03k/index.m3u8
+
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",ANTV (1080p)
@@ -2117,8 +2118,6 @@ https://freem3u.xyz/api/live/play.m3u8?vid=184
 https://freem3u.xyz/api/live/play.m3u8?vid=186
 #EXTINF:-1 group-title="Vietnam" tvg-id="ONVFamily.vn@SD",ON V Family (480p)
 https://vmttv.dpdns.org/tv360?id=187
-#EXTINF:-1 group-title="Vietnam" tvg-id="",ON Vie Drama (720p)
-http://dvrfl05.bozztv.com/vch_vchannel18/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="ONVieDramas.vn@SD",ON Vie Dramas (1080i)
 https://freem3u.xyz/api/live/play.m3u8?vid=177
 #EXTINF:-1 group-title="Vietnam" tvg-id="ONVieDramas.vn@SD",ON Vie Dramas (1080p)
@@ -2227,6 +2226,8 @@ https://dethich.pw/vtv9/index.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="VTV10.vn@HD",VTV10 (720p)
 https://dethich.pw/vtv10/index.m3u8
+#EXTINF:-1 group-title="Vietnam" tvg-id="VTV3.vn@SD",VTV3 (576p)
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
 
 #EXTINF:-1 group-title="India" tvg-id="4TVNews.in@SD",4TV News (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -6288,6 +6289,10 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="India" tvg-id="Zoom.in@SD",Zoom (576p)
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="CitiChannelOnline.in@SD",Citi Channel Online (720p)
+http://cloud.logichost.in:1935/live/citi/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="MediaVisionLiveTV.in@SD",Media Vision Live TV (576p)
+https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 
 #EXTINF:-1 group-title="Philippines" tvg-id="AbanteTV.ph@HD",Abante TV (1080p)
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
