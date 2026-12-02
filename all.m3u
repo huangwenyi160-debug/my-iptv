@@ -85,8 +85,6 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 group-title="China" tvg-id="CGTN.cn@SD",CGTN (720p)
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 group-title="China" tvg-id="CGTN.cn@SD",CGTN (720p)
-https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8
 #EXTINF:-1 group-title="China" tvg-id="CGTNDocumentary.cn@SD",CGTN Documentary (1080p)
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="China" tvg-id="CGTNDocumentary.cn@SD",CGTN Documentary (1080p)
@@ -1099,8 +1097,6 @@ rtmp://59.124.75.138:1935/sat/tv111
 http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 group-title="Taiwan" tvg-id="DaAi1.tw@SD",DaAi1 (大愛1) (720p)
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 group-title="Taiwan" tvg-id="DaAi2.tw@SD",DaAi 2 (1080p)
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 #EXTINF:-1 group-title="Taiwan" tvg-id="DaAi2.tw@SD",DaAi2 (大愛2) (720p)
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 group-title="Taiwan" tvg-id="DaliTV.tw@SD",Dali TV (大立電視台) (720p)
@@ -1179,8 +1175,6 @@ https://live.streamingfast.net/osmflivech49.m3u8
 https://live.streamingfast.net/osmflivech50.m3u8
 #EXTINF:-1 group-title="Taiwan" tvg-id="IndigenousTV.tw@SD",Indigenous TV (720p)
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 group-title="Taiwan" tvg-id="MOMOTV.tw@SD",MOMO TV (1080p)
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 group-title="Taiwan" tvg-id="PTS3.tw@SD",PTS 3
 http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="Taiwan" tvg-id="SETNews.tw@SD",SET News (三立新聞) (1080p) [Geo-blocked]
@@ -1224,8 +1218,6 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 https://afbtv.siar.us/live/afbtv.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="AhsanTV.id@SD",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia" tvg-id="AjwaTV.id@SD",Ajwa TV (1080p)
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="AKTV.id@SD",AKTV (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
 https://akativi.siar.us/live/akativi.m3u8
@@ -1272,8 +1264,6 @@ http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.
 http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="BiznetLifestyle.id@SD",Biznet Lifestyle (1080p)
 http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
-#EXTINF:-1 group-title="Indonesia" tvg-id="BNChannel.id@SD",BN Channel (1080p)
-http://ikitv.sqn.at:8000/play/a01l/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="BNChannel.id@SD",BN Channel (720p)
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch112.m3u8
@@ -1394,8 +1384,6 @@ https://stream.matrixtv.id/hls/0/stream.m3u8
 https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="MDTV.id@HD",MDTV (1080p)
 https://wahyu1ptv.pages.dev/MDTV-HD.m3u8
-#EXTINF:-1 group-title="Indonesia" tvg-id="MDTV.id@HD",MDTV (720p)
-http://ikitv.sqn.at:8000/play/a044/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="MDTV.id@HD",MDTV (720p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=dens.tv/tv-local
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
@@ -1528,8 +1516,6 @@ http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="SultraTV.id@SD",Sultra TV (720p) [Not 24/7]
 http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia" tvg-id="SurauTV.id@SD",Surau TV (720p)
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="SurauTV.id@SD",Surau TV
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="SurauTV.id@SD",Surau TV (720p) [Not 24/7]
@@ -1644,8 +1630,6 @@ https://play.fsa-stream.my.id/hls/siaran.m3u8
 https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="VTV.id@HD",VTV HD (1080p)
 http://202.150.172.59/VTVHD/index.m3u8
-#EXTINF:-1 group-title="Indonesia" tvg-id="VTV.id@HD",VTV HD (1080p)
-http://ikitv.sqn.at:8000/play/a023/index.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="YOYInternational.id@HD",YOY International (576p)
 https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8
 
@@ -3300,8 +3284,6 @@ https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8
 #EXTINF:-1 group-title="India" tvg-id="ETVCinema.in@HD",ETV Cinema HD (1080p)
 https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVCinema.in@HD",ETV Cinema HD (1080p)
-https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
-#EXTINF:-1 group-title="India" tvg-id="ETVCinema.in@HD",ETV Cinema HD (1080p)
 https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVComedy.in@HD",ETV Comedy (1080p)
 https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
@@ -3338,13 +3320,9 @@ https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a
 #EXTINF:-1 group-title="India" tvg-id="ETVPlus.in@HD",ETV Plus HD (1080p)
 https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6_5.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVPlus.in@HD",ETV Plus HD (1080p)
-https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8
-#EXTINF:-1 group-title="India" tvg-id="ETVPlus.in@HD",ETV Plus HD (1080p)
 https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVTelangana.in@SD",ETV Telangana (1080p)
 https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
-#EXTINF:-1 group-title="India" tvg-id="ETVTelangana.in@SD",ETV Telangana (1080p)
-https://d37d7pfp7vjqhh.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVTelangana.in@SD",ETV Telangana (1080p)
 https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVTelangana.in@SD",ETV Telangana (1080p)
@@ -6037,8 +6015,6 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 group-title="India" tvg-id="YRFMusic.in@SD",YRF Music (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="India" tvg-id="YRFMusic.in@SD",YRF Music (1080p)
-https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8
 #EXTINF:-1 group-title="India" tvg-id="YRFMusic.in@Nepal",YRF Music Nepal
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:-1 group-title="India" tvg-id="YuppTVVeda.in@SD",YuppTV Veda (720p)
