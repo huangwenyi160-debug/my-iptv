@@ -1037,6 +1037,10 @@ http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 group-title="China" tvg-id="CGTNSpanish.cn@SD",CGTN Spanish (576p)
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
+#EXTINF:-1 group-title="China" tvg-id="XinjiangTV3.cn@SD",Xinjiang TV 3
+http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="China" tvg-id="XinjiangTV5.cn@SD",Xinjiang TV 5
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="Hong Kong" tvg-id="AsianDrama.hk@SD",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
@@ -1958,6 +1962,8 @@ https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-43
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="ZooMoo.sg@SD",ZooMoo (1080p)
 http://168.196.127.137:6001/play/a03k/index.m3u8
+#EXTINF:-1 group-title="Singapore" tvg-id="KCM.sg@SD",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
@@ -2047,6 +2053,12 @@ https://vmttv.dpdns.org/tv360?id=htv-the-thao
 https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HTVCMovies.vn@SD",HTVC Movies (720p)
 https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 group-title="Vietnam" tvg-id="HTVCPlus.vn@SD",HTVC Plus (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+#EXTINF:-1 group-title="Vietnam" tvg-id="HTVCPureVietnamese.vn@SD",HTVC Pure Vietnamese (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=13
+#EXTINF:-1 group-title="Vietnam" tvg-id="HTVCTravelandLife.vn@SD",HTVC Travel and Life (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 group-title="Vietnam" tvg-id="HTVCWomen.vn@SD",HTVC Women (720p)
 https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HungYenTV.vn@SD",Hung Yen TV (480p)
@@ -2714,8 +2726,6 @@ https://fta.ektv.in/live/43/43_0.m3u8
 https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="B4UMovies.in@India",B4U Movies (576p)
 https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
-#EXTINF:-1 group-title="India" tvg-id="B4UMusic.in@India",B4U Music (1080p)
-https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
 #EXTINF:-1 group-title="India" tvg-id="B4UMusic.in@India",B4U Music (576p)
 http://66.102.126.10:8000/play/a01e/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="B4UMusic.in@India",B4U Music (576p)
@@ -6145,6 +6155,30 @@ https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="Nattuvartha.in@SD",Nattuvartha (1080p)
 https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="India" tvg-id="NDTVIndia.in@SD",NDTV India (576p)
+http://58.147.140.106:8000/play/a0fn/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="SRKTV.in@SD",SRK TV (720p)
+https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="ChannelDivya.in@SD",Channel Divya (576p)
+https://mcncdndigital.com/Divya/livestream/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="BalleBalle.in@HD",Balle Balle HD (1080p)
+https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="BalleBalle.in@HD",Balle Balle HD (1080p)
+https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="BalleBalle.in@HD",Balle Balle HD (1080p)
+https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="E24.in@SD",E 24 (720p)
+https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="ZeeCinema.in@HD",Zee Cinema HD (1080p)
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 group-title="India" tvg-id="NireekshanaTV.in@SD",Nireekshana TV (576p)
+https://samitaorigin.tangotv.in/NIREEKSHANATV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="ME24Tamil.in@SD",ME24 Tamil (720p)
+https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="CTV.in@SD",CTV (1080p)
+https://stream.ottlive.co.in/ctv/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="BhojpuriCinema.in@SD",Bhojpuri Cinema (1080p)
+https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 
 #EXTINF:-1 group-title="Philippines" tvg-id="AbanteTV.ph@HD",Abante TV (1080p)
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
