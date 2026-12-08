@@ -1047,6 +1047,10 @@ http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 group-title="China" tvg-id="FujianStraitsTV.cn@SD",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 group-title="China" tvg-id="CETV3.cn@SD",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+#EXTINF:-1 group-title="China" tvg-id="HunanEntertainmentChannel.cn@SD",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
 
 #EXTINF:-1 group-title="Hong Kong" tvg-id="AsianDrama.hk@SD",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
@@ -2237,6 +2241,8 @@ https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/play
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="YouTV.vn@SD",You TV
 https://freem3u.xyz/api/live/play.m3u8?vid=31
+#EXTINF:-1 group-title="Vietnam" tvg-id="HiTV.vn@SD",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 
 #EXTINF:-1 group-title="India" tvg-id="6TVTelugu.in@SD",6 TV Telugu (576p)
 https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
@@ -5793,8 +5799,6 @@ https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
 http://88.212.7.14/live/travel_xp/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="Travelxp.in@HD",Travelxp HD (1080p) [Geo-blocked]
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 group-title="India" tvg-id="Travelxp.in@Russia",Travelxp Russia (1080p)
-http://stream.mcquack.net/451/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="Tunes6.in@SD",Tunes 6 (720p)
 https://stream.d6-pro.com/Tunes6music/live/video.m3u8
 #EXTINF:-1 group-title="India" tvg-id="TV5Kannada.in@SD",TV5 Kannada (576p)
