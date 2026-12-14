@@ -1975,6 +1975,8 @@ http://168.196.127.137:6001/play/a03k/index.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="NickelodeonAsia.sg@HD",Nickelodeon Asia HD (1080i)
 http://217.131.2.164:9999/stream/test/nickth/master.m3u8
+#EXTINF:-1 group-title="Singapore" tvg-id="NickelodeonAsia.sg@HD",Nickelodeon Asia HD (1080i)
+http://62.210.114.45:4321/stream/nickth/master.m3u8
 
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
