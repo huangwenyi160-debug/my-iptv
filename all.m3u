@@ -1228,6 +1228,8 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
 #EXTINF:-1 group-title="Malaysia" tvg-id="TV2.my@SD",TV2 (1080p)
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 group-title="Malaysia" tvg-id="UpinIpinChannel.my@HD",Upin & Ipin Channel (360p)
+https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
 
 #EXTINF:-1 group-title="Indonesia" tvg-id="AFBTVKupang.id@SD",AFBTV Kupang (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://afbtvkupang.com/
@@ -1977,6 +1979,10 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hl
 http://217.131.2.164:9999/stream/test/nickth/master.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="NickelodeonAsia.sg@HD",Nickelodeon Asia HD (1080i)
 http://62.210.114.45:4321/stream/nickth/master.m3u8
+#EXTINF:-1 group-title="Singapore" tvg-id="HBOAsia.sg@HD",HBO Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:-1 group-title="Singapore" tvg-id="CinemaxAsia.sg@HD",Cinemax Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
