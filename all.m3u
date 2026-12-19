@@ -1918,8 +1918,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="CartoonNetworkAsia.sg@Thailand",Cartoon Network Asia Thailand
 http://103.148.210.190:8000/play/a14r
-#EXTINF:-1 group-title="Singapore" tvg-id="CartoonNetworkAsia.sg@Thailand",Cartoon Network Asia Thailand
-http://103.253.74.210:7070/stream/118/index.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="CartoonNetworkAsia.sg@Vietnam",Cartoon Network Asia Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 #EXTINF:-1 group-title="Singapore" tvg-id="CartoonitoAsia.sg@HD",Cartoonito Asia (720p)
@@ -6165,6 +6163,8 @@ https://stream.ottlive.co.in/ctv/index.m3u8
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="India" tvg-id="MediavisionTV.in@SD",Mediavision TV (576i)
 https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
+#EXTINF:-1 group-title="India" tvg-id="DisneyInternationalHD.in@SD",Disney International HD (1080p)
+http://58.147.140.106:8000/play/a0bi/index.m3u8
 
 #EXTINF:-1 group-title="Philippines" tvg-id="AbanteTV.ph@HD",Abante TV (1080p)
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
