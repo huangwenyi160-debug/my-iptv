@@ -1053,6 +1053,8 @@ http://192.151.150.154/live/hnyl.m3u8
 https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 #EXTINF:-1 group-title="China" tvg-id="BRTVKakuChildrensChannel.cn@SD",BRTV Kaku Childrens Channel (1080p)
 http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 group-title="China" tvg-id="GuizhouTV.cn@SD",Guizhou TV (2160p)
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 
 #EXTINF:-1 group-title="Hong Kong" tvg-id="AsianDrama.hk@SD",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
@@ -2006,7 +2008,7 @@ https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
 https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="DaNangTV2.vn@SD",Đà Nẵng TV2 (1080p) [Not 24/7]
 https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="DakLakTV.vn@HD",Đắk Lắk TV (720p)
+#EXTINF:-1 group-title="Vietnam" tvg-id="DakLakTV.vn@SD",Đắk Lắk TV (720p)
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="DienBienTV.vn@SD",Dien Bien TV (1080p)
 https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
@@ -2054,7 +2056,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9
 https://dethich.pw/htv4/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HTV5.vn@HD",HTV5 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=151
-#EXTINF:-1 group-title="Vietnam" tvg-id="HTV7.vn@HD",HTV7 (1080p)
+#EXTINF:-1 group-title="Vietnam" tvg-id="HTV7.vn@SD",HTV7 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=193
 #EXTINF:-1 group-title="Vietnam" tvg-id="HTV7.vn@SD",HTV7 (720p)
 https://dethich.pw/htv7/index.m3u8
@@ -2084,13 +2086,13 @@ https://dethich.pw/htvcphunu/index.m3u8
 https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="LangSonTV.vn@SD",Lang Son TV (720p) [Geo-blocked]
 https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="LaoCaiTV.vn@HD",Lào Cai TV (1080p)
+#EXTINF:-1 group-title="Vietnam" tvg-id="LaoCaiTV.vn@SD",Lào Cai TV (1080p)
 https://live.baolaocai.vn/channel2/stream.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="MusicBox.vn@SD",Music Box SD (720p)
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1 group-title="Vietnam" tvg-id="NgheAnTV.vn@SD",Nghe An TV (720p)
 https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="NgheAnTV.vn@HD",Nghệ An TV (1080p)
+#EXTINF:-1 group-title="Vietnam" tvg-id="NgheAnTV.vn@SD",Nghệ An TV (1080p)
 https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="ONBiBi.vn@SD",ON BiBi (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=178
@@ -2138,7 +2140,7 @@ https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 https://qpvn.vn/live/qpvn/master.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="QuangNamTV.vn@SD",Quang Nam TV
 https://freem3u.xyz/api/live/play.m3u8?vid=80
-#EXTINF:-1 group-title="Vietnam" tvg-id="QuangNgaiTV.vn@HD",Quảng Ngãi TV1 (1080p)
+#EXTINF:-1 group-title="Vietnam" tvg-id="QuangNgaiTV.vn@SD",Quảng Ngãi TV1 (1080p)
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="SCTV2.vn@SD",SCTV2 (720p)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
@@ -2180,7 +2182,7 @@ https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 https://live.tvon.vn/s8/hls/vntoday/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="VinhLongTV1.vn@SD",Vinh Long TV 1 (720p)
 https://dethich.pw/thvl1/index.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="VinhLongTV1.vn@HD",Vinh Long TV 1 (576p) [Not 24/7]
+#EXTINF:-1 group-title="Vietnam" tvg-id="VinhLongTV1.vn@SD",Vinh Long TV 1 (576p) [Not 24/7]
 http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="VinhLongTV2.vn@SD",Vinh Long TV 2 (1080p)
 https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
@@ -3332,7 +3334,7 @@ https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a
 https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVLife.in@SD",ETV Life (1080p)
 https://mumbai-edge.smartplaytv.in/ETVLIFE/index.m3u8
-#EXTINF:-1 group-title="India" tvg-id="ETVMusic.in@HD",ETV Music (1080p)
+#EXTINF:-1 group-title="India" tvg-id="ETVMusic.in@SD",ETV Music (1080p)
 https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ETVMusic.in@SD",ETV Music (1080p)
 https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
@@ -3751,7 +3753,7 @@ https://cdn.pishow.tv/ott/live/1043/master.m3u8
 https://fta.ektv.in/live/586/master.m3u8
 #EXTINF:-1 group-title="India" tvg-id="IndiaTV.in@SD",India TV (576p)
 https://streams.tangotv.in/INDIATV/ORIGIN/index.m3u8
-#EXTINF:-1 group-title="India" tvg-id="IndiaTVAapKiAdalat.in@SD",India TV Aap Ki Adalat (1080p) [Geo-blocked]
+#EXTINF:-1 group-title="India" tvg-id="IndiaTVAapKiAdalat.in@HD",India TV Aap Ki Adalat (1080p) [Geo-blocked]
 https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="India" tvg-id="IndiaTVSpeedNews.in@HD",India TV Speed News (1080p)
 https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
@@ -4410,7 +4412,7 @@ https://mumt04.tangotv.in/m18aqlK4NDTVMARATHI/index.m3u8
 https://vg-ndtvwatcho.akamaized.net/vglive-sk-238731/main.m3u8
 #EXTINF:-1 group-title="India" tvg-id="NDTVProfit.in@SD",NDTV Profit (1080p)
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
-#EXTINF:-1 group-title="India" tvg-id="NDTVProfit.in@HD",NDTV Profit (1080p)
+#EXTINF:-1 group-title="India" tvg-id="NDTVProfit.in@SD",NDTV Profit (1080p)
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
 #EXTINF:-1 group-title="India" tvg-id="NDTVProfit.in@SD",NDTV Profit (576p)
 https://cdn.pishow.tv/ott/live/1287/master.m3u8
