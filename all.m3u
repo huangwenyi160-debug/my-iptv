@@ -1124,6 +1124,8 @@ http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
 http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 group-title="Hong Kong" tvg-id="nowChineseDramaChannel.hk@SD",now Chinese Drama Channel
 http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 group-title="Hong Kong" tvg-id="CelestialClassicMovies.hk@SD",Celestial Classic Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 
 #EXTINF:-1 group-title="Taiwan" tvg-id="BeautifulLifeTV.tw@SD",Beautiful Life TV (720p)
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
@@ -2009,6 +2011,8 @@ http://62.210.114.45:4321/stream/nickth/master.m3u8
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 #EXTINF:-1 group-title="Singapore" tvg-id="CinemaxAsia.sg@HD",Cinemax Asia HD (1080p)
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+#EXTINF:-1 group-title="Singapore" tvg-id="ZooMoo.sg@SD",ZooMoo (720p)
+https://streaming.onnethn.com/ZooMoo/index.m3u8
 
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnNinhTV.vn@HD",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
@@ -6195,8 +6199,12 @@ http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
 http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="DiscoveryChannel.in@HD",Discovery Channel HD (1080p)
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="TLC.in@SD",TLC (576p)
+http://45.251.32.131:8096/TLC/index.m3u8
+#EXTINF:-1 group-title="India" tvg-id="TLC.in@HD",TLC HD (1080p)
+http://45.251.32.131:8096/TLC_HD/index.m3u8
 
-#EXTINF:-1 group-title="Philippines" tvg-id="AbanteTV.ph@HD",Abante TV (1080p)
+#EXTINF:-1 group-title="Philippines" tvg-id="AbanteNewsTV.ph@HD",Abante News TV (1080p)
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 #EXTINF:-1 group-title="Philippines" tvg-id="BilyonaryoNewsChannel.ph@SD",Bilyonaryo News Channel (1080p) [Geo-blocked]
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
