@@ -1055,6 +1055,8 @@ http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 #EXTINF:-1 group-title="China" tvg-id="HarbinLifestyleChannel.cn@SD",Harbin Lifestyle Channel
 http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
+#EXTINF:-1 group-title="China" tvg-id="BeijingSatelliteTV.cn@HD",Beijing Satellite TV HD (2160p)
+http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 
 #EXTINF:-1 group-title="Hong Kong" tvg-id="AsianDrama.hk@SD",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
@@ -1983,6 +1985,8 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://streaming.onnethn.com/ZooMoo/index.m3u8
 #EXTINF:-1 group-title="Singapore" tvg-id="AXNAsia.sg@Singapore",AXN Asia (720p)
 https://live.msnetworks.net/axn/master.m3u8
+#EXTINF:-1 group-title="Singapore" tvg-id="HBOAsia.sg@SD",HBO Asia SD
+https://tinyurl.com/HBOAsiaSD
 
 #EXTINF:-1 group-title="Vietnam" tvg-id="AnGiangTV1.vn@SD",An Giang TV 1 (576p)
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
@@ -2024,8 +2028,6 @@ http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="DongNaiTV1.vn@SD",Dong Nai TV 1 (720p) [Geo-blocked]
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="DongNaiTV2.vn@SD",Dong Nai TV 2 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=255
 #EXTINF:-1 group-title="Vietnam" tvg-id="DongNaiTV2.vn@SD",Dong Nai TV 2 (720p)
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="DongNaiTV3.vn@SD",Dong Nai TV 3 (720p)
@@ -2042,8 +2044,6 @@ https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HaGiangTV.vn@SD",Ha Giang TV (720p)
 https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
-#EXTINF:-1 group-title="Vietnam" tvg-id="HaTinhTV.vn@SD",Ha Tinh TV (720p)
-https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HanoiTV1.vn@SD",HanoiTV1 (720p)
 https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
 #EXTINF:-1 group-title="Vietnam" tvg-id="HTV1.vn@SD",HTV1 (1080p)
@@ -6060,8 +6060,6 @@ https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u
 https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ZeeMadhyaPradeshChhattisgarh.in@SD",Zee Madhya Pradesh Chhattisgarh (720p)
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
-#EXTINF:-1 group-title="India" tvg-id="ZeeMarathi.in@HD",Zee Marathi HD (720p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ZeeNews.in@SD",Zee News (1080p)
 https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ZeeNews.in@SD",Zee News (1080p)
@@ -6136,3 +6134,7 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://stream.kdlc.click/hls/0/stream.m3u8
 #EXTINF:-1 group-title="Philippines" tvg-id="TAPSports.ph@SD",TAP Sports (1080p) [Geo-blocked]
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+#EXTINF:-1 group-title="Philippines" tvg-id="ANC.ph@SD",ANC
+https://tinyurl.com/ANCPinoy
+#EXTINF:-1 group-title="Philippines" tvg-id="Myx.ph@SD",Myx
+https://tinyurl.com/MYXTVPH
